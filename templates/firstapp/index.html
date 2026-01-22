@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+{% extends 'firstapp/base.html'  %}
+
+{% block title_block %}
+Home
+{% endblock  %}
+
+{% block child_block%}
+<h1>This is homepage </h1>
+{% for item in data%}
+<h1>{{item.item_id}}</h1>
+<h1>{{item.item_name}}</h1>
+
+{% endfor %}
+{% endblock %}
